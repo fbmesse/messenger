@@ -22,7 +22,7 @@
     launcherSize: '50px', // Ukuran tombol/logo desktop
     mobileLauncherSize: '50px', // Ukuran tombol/logo HP
     ctaText: 'Hubungi Kami',
-    ctaUrl: 'https://www.facebook.com/profile.php?id=61593241347707',
+    ctaUrl: 'https://www.facebook.com/kungfupanda88.admin/',
     storageKey: 'customMessengerPersistentV4',
     randomReplies: [
       'Terima kasih telah mengunjungi website kami.',
